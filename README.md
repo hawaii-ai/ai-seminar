@@ -1,11 +1,11 @@
-UH Manoa Weekly AI Seminar
+UH Manoa Weekly AI Seminar (sponsored by [PACAID](https://pacaid.cc.hawaii.edu/)
 - Fridays 12:00-13:30. Anyone is welcome!
 - Weekly topics and other AI events at UHM are announced on our mailing list. To subscribe, email listserv@lists.hawaii.edu with no subject and the following body:
   
 `SUBSCRIBE AI-SEMINAR firstname lastname`
 
 - To unsubscribe, send blank email to AI-SEMINAR-signoff-request@lists.hawaii.edu
-- To get ICS 692 credit, contact [psadow](https://peterjsadowski.github.io/) at hawaii
+- To get ICS 692 credit for Spring 2027, contact [psadow](https://peterjsadowski.github.io/) at hawaii
 
 # 2026 Fall Schedule
 
