@@ -1,4 +1,4 @@
-UH Manoa Weekly AI Seminar (sponsored by [PACAID](https://pacaid.cc.hawaii.edu/))
+UH Manoa Weekly AI Seminar (hosted by [MEDAI](https://pacaid.cc.hawaii.edu/cores/medai/))
 - Fridays 12:00-13:30. Anyone is welcome!
 - Weekly topics and other AI events at UHM are announced on our mailing list. To subscribe, email listserv@lists.hawaii.edu with no subject and the following body:
   
